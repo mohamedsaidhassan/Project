@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YaLaHome</title>
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.1/dist/flowbite.min.js"></script>
+</head>
+<body>
+
+        <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+             
+            <div class="flex items-center">
+               
+                <div class="w-20 h-20 bg-yellow-500 rounded-full flex items-center justify-center mr-">
+                    <span class="text-white font-bold text-2xl">Yala M</span>
+                </div>
+                <h1 class="text-2xl font-extrabold text-blue-950">ashaouier</h1>
+       
+            </div>
+            <div class="hidden md:flex space-x-6">
+               <div class="hidden w-full md:block md:w-auto" id="navbar-dropdown">
+      <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li>
+          <a href="products.html" class="block py-2 px-3 text-black bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Home</a>
+        </li>
+    
+        
+        <li>
+          <a href="products.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Products</a>
+        </li>
+        <li>
+          <a href="#contact" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contact</a>
+        </li>
+      </ul>
+    </div>
+            </div>
+            <a href="products.html" class="bg-yellow-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-yellow-600 transition duration-300">Order Now</a>
+        </nav>
+    </header>
+
+
+<section id="about" class=" w-full bg-gray-100   text-black py-12">
+  
+  <!-- First Row -->
+  <div class="max-w-4xl mx-auto px-10 rounded-2xl shadow-lg bg-gray-250  max-w-4xl justify-content-center">
+    <div class="flex flex-col lg:flex-row items-center gap-8">
+      
+      <!-- Text -->
+      <div class="lg:w-5/12 w-full">
+        <h2 class="text-3xl font-bold mb-4">
+          SHobeak Lobeak
+        </h2>
+        <p class="mb-6 text-black-300">
+        Yala Mashouier is trasportaion and delivery service that provides a convenient and efficient way for customers to order food, groceries, and other essentials from local businesses. With a user-friendly app and website, Yala Mashouier connects customers with nearby restaurants, stores, and service providers, allowing them to browse menus, place orders, and track deliveries in real-time. The platform offers a wide range of options, including various cuisines, grocery items, and even pharmacy products. Yala Mashouier aims to enhance the customer experience by providing fast and reliable delivery services while supporting local businesses in the community.
+        </p>
+        <button class="border border-yellow-400 text-yellow-400 px-5 py-2 rounded-full hover:bg-yellow-400 hover:text-black transition">
+          Learn more
+        </button>
+      </div>
+
+      <!-- Image -->
+      <div class="lg:w-7/12 w-full">
+        <img src="bsoraaElsarokh.png" class="w-full rounded shadow-lg" />
+      </div>
+
+    </div>
+    <br>
+  </div>
+
+ 
+
+</section>
+
+
+
+     <!-- <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-4xl font-extrabold text-blue-950 mb-4">شبيك لبيك</h3>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-16"> اطلب من مشاوير للبيت</p>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-gray-100 p-10 rounded-3xl shadow-sm hover:shadow-lg transition duration-300 flex flex-col items-center">
+                    <img src="https://th.bing.com/th/id/R.abde26f5df5b760d040cf8179c762695?rik=Nh3SIB0g8ew5Jg&pid=ImgRaw&r=0" class="w-24 h-24 mb-6">
+                    <h4 class="text-2xl font-bold text-blue-950 mb-3">عيش مفقع</h4>
+                    <p class="text-gray-700">بلاهنا والشفا</p>
+                    <a href="#order" class="bg-yellow-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-yellow-600 transition duration-300">Order Now</a>
+                </div>
+            
+                <div class="bg-gray-100 p-10 rounded-3xl shadow-sm hover:shadow-lg transition duration-300 flex flex-col items-center">
+                    <img src="https://th.bing.com/th/id/R.abde26f5df5b760d040cf8179c762695?rik=Nh3SIB0g8ew5Jg&pid=ImgRaw&r=0" class="w-24 h-24 mb-6">
+                    <h4 class="text-2xl font-bold text-blue-950 mb-3">عيش سخن</h4>
+                    <p class="text-gray-700">بالهنا والشفا</p>
+                    <a href="#order" class="bg-yellow-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-yellow-600 transition duration-300">Order Now</a>
+                </div>
+                <div class="bg-gray-100 p-10 rounded-3xl shadow-sm hover:shadow-lg transition duration-300 flex flex-col items-center">
+                    <img src="https://th.bing.com/th/id/R.abde26f5df5b760d040cf8179c762695?rik=Nh3SIB0g8ew5Jg&pid=ImgRaw&r=0" class="w-24 h-24 mb-6">
+                    <h4 class="text-2xl font-bold text-blue-950 mb-3">عيش ملدن</h4>
+                    <p class="text-gray-700">بالهنا والشفا</p>
+                    <a href="#order" class="bg-yellow-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-yellow-600 transition duration-300">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+        <section class="container mx-auto px-6 py-12">
+        <h2 class="text-3xl font-bold text-center mb-8">Our Products</h2>
+        <div id="products-container" class="grid grid-cols-1 md:grid-cols-3 flex justify-content gap-6">
+        
+            
+                <!-- <div class="w-full h-48 bg-gray-200 rounded-lg mb-4  items-center text-center ">
+                    <span class="text-gray-500">Product Image</span>
+                    <h3>Product Name</h3>
+                    <p>Product Description</p>
+                 </div> -->
+           
+        </div>
+    </section>
+
+    
+
+<div id="gallery" class="relative w-full" data-carousel="slide">
+    <!-- Carousel wrapper -->
+    <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
+         <!-- Item 1 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://flowbite.s3.amazonaws.com/docs/gallery/square/image-1.jpg" class="absolute block max-w-full h-auto -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="">
+        </div>
+        <!-- Item 2 -->
+         <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://flowbite.s3.amazonaws.com/docs/gallery/square/image-3.jpg" class="absolute block max-w-full h-auto -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="">
+        </div>
+        <!-- Item 3 -->
+       
+
+        <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
+            <img src="https://www.thaqfny.com/wp-content/uploads/2020/08/%D8%A7%D9%84%D9%83%D8%B4%D8%B1%D9%8A.jpg" class="absolute block max-w-200 h-auto -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="">
+        </div>
+        <!-- Item 4 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://flowbite.s3.amazonaws.com/docs/gallery/square/image-4.jpg" class="absolute block max-w-full h-auto -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="">
+        </div>
+        <!-- Item 5 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://flowbite.s3.amazonaws.com/docs/gallery/square/image-5.jpg" class="absolute block max-w-full h-auto -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="">
+        </div>
+    </div>
+    <!-- Slider controls -->
+    <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+            <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+            <span class="sr-only">Previous</span>
+        </span>
+    </button>
+    <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+            <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+            <span class="sr-only">Next</span>
+        </span>
+    </button>
+</div>
+
+
+ 
+
+    <section class="space-y-6 bg-gray-100 p-10 rounded-3xl shadow-lg" id="contact">
+  <div class="py-8 lg:py-16 px-4 mx-auto w-screen-md">
+      <h2 class="mb-4 text-4xl tracking-tight font-extrabold text-center text-gray-900 dark:text-dark">Contact Us</h2>
+      <p class="mb-8 lg:mb-16 font-light text-center text-gray-500 dark:text-dark-500 sm:text-xl">Got a technical issue? Want to send feedback about a beta feature? Need details about our Business plan? Let us know.</p>
+      <form action="#" class="space-y-8">
+          <div>
+              <label for="email" class="block mb-2 text-sm font-medium text-gray-900 dark:text-dark-300">Your email</label>
+              <input type="email" id="email" class="w-full px-6 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-yellow-400" placeholder="name@flowbite.com" required>
+          </div>
+          <div>
+              <label for="subject" class="block mb-2 text-sm font-medium text-gray-900 dark:text-dark-300">Subject</label>
+              <input type="text" id="subject" class="w-full px-6 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-yellow-400" placeholder="Let us know how we can help you" required>
+          </div>
+          <div class="sm:col-span-2">
+              <label for="message" class="block mb-2 text-sm font-medium text-gray-900 dark:text-dark-400">Your message</label>
+              <textarea id="message" rows="6" class="w-full px-6 py-3 border border-gray-300  focus:outline-none focus:ring-2 focus:ring-yellow-400" placeholder="Leave a comment..."></textarea>
+          </div>
+          <button type="submit" class="py-3 px-5 text-sm font-medium text-center text-white rounded-lg bg-primary-700 sm:w-fit hover:bg-primary-800 focus:ring-4 focus:outline-none focus:ring-primary-300 dark:bg-primary-600 dark:hover:bg-primary-700 dark:focus:ring-primary-800">Send message</button>
+      </form>
+  </div>
+</section>
+
+
+    
+    <footer class="bg-yellow-400 py-10" id="footer">
+        <div class="container mx-auto px-6 text-center space-y-4">
+            <p class="text-gray-700">&copy; Mohamed Siaed Hassan.</p>
+            <div class="flex justify-center space-x-6 text-sm">
+                <a href="#" class="text-gray-600 hover:text-yellow-500">Privacy Policy</a>
+                <a href="#" class="text-gray-600 hover:text-yellow-500">Terms of Service</a>
+            </div>
+            <div class="flex justify-center space-x-6 pt-4">
+                <a href="#" class="w-8 h-8"><img src="https://img.icons8.com/color/48/facebook-new.png"> </a>
+                <a href="#" class="w-8 h-8"><img src="https://img.icons8.com/color/48/instagram-new.png"></a>
+                <a href="#" class="w-8 h-8"><img src="https://img.icons8.com/color/48/twitter--v1.png"></a>
+            </div>
+        </div>
+    </footer>
+
+
+
+  
+
+
+
+    
+    <script>
+        var products ;
+      (  async function fetchProducts() {
+            try {
+                const response = await fetch('products.json');
+                 products = await response.json();
+                // console.log(products);
+            } catch (error) {
+                console.error('Error fetching products:', error);
+            }
+        }());
+
+       setTimeout(() => {
+       products.slice(0,3).forEach((product,index) => {
+
+            const container = document.getElementById('products-container');
+            const productCard = document.createElement('div');
+
+            productCard.classList.add(
+    'w-full', 
+    'p-6',                           
+    'bg-white',                      
+    'rounded-xl',                    
+    'mb-4', 
+    'flex', 'flex-col', 'items-center', 'text-center', 
+    'shadow-lg',                    
+    'transition-all', 'duration-300', 'ease-in-out', 
+    'hover:shadow-2xl',             
+    'hover:-translate-y-2'          
+);
+            productCard.innerHTML = `
+                <span class="text-gray-500"><img src="${product.image}" alt="${product.title}" class="w-full h-50 object-cover rounded-lg"></span>
+                <h3 class="line-clamp-1 text-2xl"><strong>${product.title}</strong></h3>
+                <p class="line-clamp-3">${product.description}</p>
+                <button class="mt-4 bg-yellow-500 text-white px-4 py-2 rounded-xl font-semibold hover:bg-yellow-600 transition duration-300">make an order</button>
+                <br>
+            `;
+            let button = productCard.getElementsByTagName('button')[0]
+            let flag=0
+            button.addEventListener('click', function() 
+            {
+             window.location.href='products.html'                           
+                
+            });
+                container.appendChild(productCard);
+            if(index==2){
+                productCard.classList.add('col-span-1');
+             
+            }
+          
+
+        });
+
+       }, 1000);
+    </script>
+</body>
+</html>
